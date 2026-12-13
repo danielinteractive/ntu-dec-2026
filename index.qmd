@@ -110,6 +110,16 @@ Merck KGaA / Boehringer / Sanofi / Bayer Biomarker Exchange Days
 
 See [his talks](https://numbersman77.github.io/kasparrufibach/talks.html).
 
+## My AI experience in 2024 vs. 2026
+
+| Disappointment in 2024 | Productive use in 2026 |
+| --- | --- |
+| Bad at translating code (e.g. R to Julia) | Translates code well between e.g. SAS and R |
+| Bad at mathematics, e.g. inverse functions | Can solve difficult math problems |
+| Bad at writing tests | Draft tests, run them, and investigate failures |
+| Bad at slide generation | Create and revise slides with visual feedback |
+| Made up literature references | Can reliably find literature references |
+
 ## Thought experiment #1
 
 Thought experiment #1: Organizations automate entire statistician's job using AI.
@@ -304,6 +314,10 @@ Humans (statisticians) must still own:
 
 :::
 
+## Very Important
+
+![From https://tidydesign.substack.com/p/y-code-when-ai by Hadley Wickham](assets/still-your-work.webp){fig-align="center"}
+
 ## The judgment paradox
 
 We also need to address the paradox:
@@ -384,6 +398,8 @@ The only source of knowledge is experience. (Attributed to Albert Einstein.)
 
 :::
 
+
+
 ## From the backyard to the frontyard (Tukey and Bühlmann, 2026)
 
 ::: {.incremental}
@@ -411,6 +427,19 @@ Statistical education should therefore rest on three interdependent pillars:
 3. Competence in drawing valid conclusions under uncertainty, assessing limitations, ensuring reproducibility, and communicating results clearly and transparently to interdisciplinary collaborators, decision-makers, and the broader public.
 
 :::
+
+
+## Programming: Keep the engineering workflow
+
+**Design → Plan → Implement in steps → Check → Review**
+
+1. Explain the user need, interface, constraints, and acceptance criteria
+2. Ask the assistant to inspect the project and propose a plan
+3. Implement one small, reviewable change at a time
+4. Run examples, tests, and package checks; inspect the results
+5. Review the diff and update documentation before committing
+
+[Hadley Wickham's Tidy design principles](https://tidydesign.substack.com/) provide useful reading for designing APIs that humans and assistants can understand.
 
 
 ## What do statisticians bring to the table?
@@ -552,9 +581,9 @@ Analysts not engaged in lifelong learning are already replaceable by AI.
 
 ::: {.incremental}
 
-- Lifelong learning is essential to stay relevant in the age of AI
 - Your human judgment, creativity, empathy and ethical reasoning remain irreplaceable in the age of AI
 - Embrace AI as a tool to augment your capabilities, not as a replacement for them
+- Lifelong learning is essential to stay relevant in the age of AI
 
 :::
 
