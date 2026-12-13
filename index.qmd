@@ -216,16 +216,6 @@ Activities that never were a good value proposition for statisticians:
 
 :::
 
-## What counts is the outcome
-
-You may like the process: programming, data analysis, pure execution, etc.
-
-::: {.fragment}
-
-What counts is the outcome: impact decisions, human judgment.
-
-:::
-
 ## AI and judgment
 
 AI can efficiently generate an answer.
@@ -239,6 +229,8 @@ Does it answer the question that was posed?
 ::: {.fragment}
 
 Judgment determines whether it is an answer we should act upon.
+But in order to judge, we need to be able to understand the answer in the first place.
+This requires both domain knowledge and statistical expertise.
 
 :::
 
@@ -267,7 +259,7 @@ Judgment determines whether it is an answer we should act upon.
 ::: {.fragment}
 AI drives cost of execution to zero.
 
-Value migrates to the right.
+Value migrates to the right: Interpretation, Judgment, and Decision leadership.
 :::
 
 ## AI increasingly can
@@ -288,7 +280,7 @@ AI increasingly can:
 
 - Summarize results.
 
-- Generate designs.
+- Generate experimental designs.
 
 :::
 
@@ -326,19 +318,11 @@ AI may destroy the mechanism by which we acquire judgment.
 
 AI makes experts more productive while potentially making it harder to create next generation of experts.
 
-:::
-
-## Knowledge and experience
-
-The only source of knowledge is experience.
-
-::: {.fragment}
-
-Attributed to Albert Einstein.
+The only source of knowledge is experience. (Attributed to Albert Einstein.)
 
 :::
 
-## Lots of discussion
+## Lots of recent publications
 
 [Harbron (2026)](https://doi.org/10.1002/pst.70100).
 
@@ -400,15 +384,34 @@ Attributed to Albert Einstein.
 
 :::
 
-## From the backyard to the frontyard
+## From the backyard to the frontyard (Tukey and Bühlmann, 2026)
+
+::: {.incremental}
 
 To keep their value in the age of AI, statisticians have to move from the backyard to the frontyard.
 
+- A strong, visible, and forward-looking education in Statistics is of central importance
+- While AI technologies permeate many sectors of the economy and society, they do not replace statistical thinking nor the process of (mathematical) modeling
+:::
+
 ::: {.fragment}
 
-Freely adapted from Tukey and [Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
+Freely adapted from [Tukey and Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
 
 :::
+
+##  From the backyard to the frontyard (cont'd)
+
+Statistical education should therefore rest on three interdependent pillars:
+
+::: {.incremental}
+
+1. A solid grounding in mathematics and principled model formulation, enabling abstraction, rigor and transfer of methods across domains
+2. The ability to use modern computational tools, including Machine Learning and AI techniques, and to apply them responsibly to complex problems arising in science, industry, and society.
+3. Competence in drawing valid conclusions under uncertainty, assessing limitations, ensuring reproducibility, and communicating results clearly and transparently to interdisciplinary collaborators, decision-makers, and the broader public.
+
+:::
+
 
 ## What do statisticians bring to the table?
 
