@@ -27,7 +27,7 @@ title-slide-attributes:
 ::: {.incremental}
 
 - I would like to **inspire** you with my career path
-- I would like to **motivate** you to keep studying statistics
+- I would like to **motivate** you to keep studying statistics and still learn programming
 - I would like to **encourage** you to not be afraid of the AI revolution
 
 :::
@@ -100,14 +100,16 @@ title-slide-attributes:
 
 # Statistics in the AI Era
 
-The following slides reproduce the content of Kaspar Rufibach’s presentation, including its backup slides.
+## Acknowledgements
+
 These slides are heavily leaning on Kaspar Rufibach's presentation:
 
-https://numbersman77.github.io/kasparrufibach/talks.html
 03.11.2026	
 Merck KGaA / Boehringer / Sanofi / Bayer Biomarker Exchange Days	
 Value proposition for statisticians and other quantitative scientists in AI-enhanced drug development
 https://numbersman77.github.io/kasparrufibach/files/talks/20261103_Rufibach_BiomarkerDays_handout.pdf
+
+see his talks at https://numbersman77.github.io/kasparrufibach/talks.html
 
 ## Thought experiment #1 {.smaller}
 
