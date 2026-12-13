@@ -98,64 +98,109 @@ title-slide-attributes:
   
 :::
 
-# Statistics in the AI Era
+# Statisticians in the AI Era
 
 ## Acknowledgements
 
 These slides are heavily leaning on Kaspar Rufibach's presentation:
 
-03.11.2026	
-Merck KGaA / Boehringer / Sanofi / Bayer Biomarker Exchange Days	
-Value proposition for statisticians and other quantitative scientists in AI-enhanced drug development
-https://numbersman77.github.io/kasparrufibach/files/talks/20261103_Rufibach_BiomarkerDays_handout.pdf
+03.11.2026  
+Merck KGaA / Boehringer / Sanofi / Bayer Biomarker Exchange Days  
+[Value proposition for statisticians and other quantitative scientists in AI-enhanced drug development](https://numbersman77.github.io/kasparrufibach/files/talks/20261103_Rufibach_BiomarkerDays_handout.pdf)
 
-see his talks at https://numbersman77.github.io/kasparrufibach/talks.html
+See [his talks](https://numbersman77.github.io/kasparrufibach/talks.html).
 
-## Thought experiment #1 {.smaller}
+## Thought experiment #1
 
 Thought experiment #1: Organizations automate entire statistician's job using AI.
 
+::: {.fragment}
+
 By doing so, would they miss anything?
+
+:::
+
+::: {.fragment}
 
 If your answer is...
 
+:::
+
+::: {.fragment}
+
 ...no: find another subject.
+
+:::
+
+::: {.fragment}
 
 ...yes: That is your future value proposition.
 
-## Thought experiment #2 {.smaller}
+:::
+
+## Thought experiment #2
 
 Thought experiment #2: Lots of talk about AI making statisticians redundant.
 
+::: {.fragment}
+
 Does anyone ever talk about AI making medical doctors redundant? Why not? Are they not even at greater risk?
 
-## The statistician’s value {.smaller}
+:::
+
+## The statistician’s value
 
 Indeed, many statisticians find it hard to articulate their own value.
 
+::: {.fragment}
+
 While aspects of the statistician’s role will change, I propose that AI will make the core components of a statistician’s skillset even more critical in the future.
+
+:::
 
 [Harbron (2026)](https://doi.org/10.1002/pst.70100)
 
-## We have been there before {.smaller}
+## We have been there before
 
 Modelling & simulation.
 
+::: {.fragment}
+
 Real-world data.
+
+:::
+
+::: {.fragment}
 
 Data Science.
 
+:::
+
+::: {.fragment}
+
 Statisticians are still here.
 
+:::
+
+::: {.fragment}
+
 But this time might be different.
+
+:::
+
+[Harbron (2026)](https://doi.org/10.1002/pst.70100)
+
+## But this time might be different
 
 The frustration of statisticians not always being included in the right discussions isn’t a new problem, but without careful management, it could be heightened by the ubiquitous availability of AI.
 
 [Harbron (2026)](https://doi.org/10.1002/pst.70100)
 
-## Value of primarily operational work will change {.smaller}
+## Value of primarily operational work will change
 
 Activities that never were a good value proposition for statisticians:
+
+::: {.incremental}
 
 - Only being able to perform a t-test.
 
@@ -169,17 +214,33 @@ Activities that never were a good value proposition for statisticians:
 
 - Manual output generation and quality control.
 
+:::
+
+## What counts is the outcome
+
 You may like the process: programming, data analysis, pure execution, etc.
+
+::: {.fragment}
 
 What counts is the outcome: impact decisions, human judgment.
 
-## AI and judgment {.smaller}
+:::
+
+## AI and judgment
 
 AI can efficiently generate an answer.
 
+::: {.fragment}
+
 Does it answer the question that was posed?
 
+:::
+
+::: {.fragment}
+
 Judgment determines whether it is an answer we should act upon.
+
+:::
 
 ## The value shift
 
@@ -209,9 +270,11 @@ AI drives cost of execution to zero.
 Value migrates to the right.
 :::
 
-## AI and human responsibility {.smaller}
+## AI increasingly can
 
 AI increasingly can:
+
+::: {.incremental}
 
 - Generate code.
 
@@ -227,7 +290,13 @@ AI increasingly can:
 
 - Generate designs.
 
+:::
+
+## Humans (statisticians) must still own
+
 Humans (statisticians) must still own:
+
+::: {.incremental}
 
 - Question. Estimand. Assumptions.
 
@@ -241,123 +310,215 @@ Humans (statisticians) must still own:
 
 - Taking responsibility for the decision.
 
-Orchestration of people and evidence.
+:::
 
-Downstream validator or upstream architect?
-
-## The judgment paradox {.smaller}
+## The judgment paradox
 
 We also need to address the paradox:
 
+::: {.fragment}
+
 AI may destroy the mechanism by which we acquire judgment.
+
+:::
+
+::: {.fragment}
 
 AI makes experts more productive while potentially making it harder to create next generation of experts.
 
-## Knowledge and experience {.smaller}
+:::
+
+## Knowledge and experience
 
 The only source of knowledge is experience.
+
+::: {.fragment}
 
 Attributed to Albert Einstein.
 
-Information is not knowledge.
+:::
 
-The only source of knowledge is experience.
-
-You need experience to gain wisdom.
-
-## Lots of discussion {.smaller}
+## Lots of discussion
 
 [Harbron (2026)](https://doi.org/10.1002/pst.70100).
 
+::: {.fragment}
+
 [Vandemeulebroecke et al. (2026)](https://doi.org/10.1002/pst.70159).
+
+:::
+
+::: {.fragment}
 
 [Gorst-Rasmussen (2026)](https://arxiv.org/abs/2608.29629).
 
+:::
+
+::: {.fragment}
+
 [Sosa and Betancourt (2026)](https://arxiv.org/abs/2608.20541).
+
+:::
+
+::: {.fragment}
 
 [Donoho et al. (2026)](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2680161).
 
+:::
+
+::: {.fragment}
+
 [Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
+
+:::
+
+::: {.fragment}
 
 [Hoerl (2026)](https://doi.org/10.1080/08982112.2025.2556222).
 
+:::
+
+::: {.fragment}
+
 [Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
 
-[BBS seminar 11.11.2026](https://baselbiometrics.github.io/home/docs/events_past.html) (slides and recording available soon).
+:::
 
-[2-day EMA workshop 12./13.11.2026](https://www.ema.europa.eu/en/events/hma-ema-multistakeholder-ai-data-forum-build-trustworthy-ai-strong-data-foundations#registration-89650).
+## Where does that leave us?
 
-## Where does that leave us? {.smaller}
+::: {.incremental}
 
-- AUTOMATE EXECUTION: Anything that can safely be automated should be.
+- **Automate execution**: Anything that can safely be automated should be.
 
-- OWN THE QUESTION: Do not allow AI efficiency to substitute for problem formulation.
+- **Own the question**: Do not allow AI efficiency to substitute for problem formulation.
 
-- INCREASE EFFICIENCY AND OWN INNOVATION: Use AI to improve trial design and evidence generation.
+- **Increase efficiency and own innovation**: Use AI to improve experimental design and evidence generation.
 
-- OWN ACCOUNTABILITY: A machine cannot be accountable to a patient, governance committee, or regulator.
+- **Own accountability**: A machine cannot be accountable to a patient, governance committee, or regulator.
 
-- COMMIT TO TRAINING THE NEXT GENERATION OF JUDGES: Do not allow automation to eliminate the experiences from which expertise develops.
+- **Commit to training the next generation of judges**: Do not allow automation to eliminate the experiences from which expertise develops.
 
-## From the backyard to the frontyard {.smaller}
+:::
 
-To keep their value in the age of AI statisticians have to move from the backyard to the frontyard.
+## From the backyard to the frontyard
+
+To keep their value in the age of AI, statisticians have to move from the backyard to the frontyard.
+
+::: {.fragment}
 
 Freely adapted from Tukey and [Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
 
+:::
 
-## What do statisticians bring to the table? {.smaller}
+## What do statisticians bring to the table?
 
 ...displaying the integrity to stand by the correct answer even if it is unpopular and not what the team wanted to hear.
 
 [Harbron (2026)](https://doi.org/10.1002/pst.70100)
 
-## What do statisticians bring to the table? {.smaller}
+## What do statisticians bring to the table?
 
-Statistical judgment is not a checklist, but rather a pattern recognition capacity built over years of encountering failures, anomalies and edge cases. In AI-assisted environments, statistical judgment functions as the human-in-the-loop mechanism that evaluates whether automated outputs align with clinical intent, causal logic and regulatory expectations.
+Statistical judgment is not a checklist, but rather a pattern recognition capacity built over years of encountering failures, anomalies and edge cases.
 
-...
+::: {.fragment}
 
-...biostatisticians retain responsibility for methodological choices, interpretation and regulatory accountability. Foundational decisions around study design, estimand definition and overall analysis strategy require expert judgment to balance statistical rigor, clinical relevance, ethical considerations and regulatory expectations.
+In AI-assisted environments, statistical judgment functions as the human-in-the-loop mechanism that evaluates whether automated outputs align with clinical intent, causal logic and regulatory expectations.
+
+:::
 
 [Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
 
-## AI is a tool {.smaller}
+## What do statisticians bring to the table? (continued)
+
+...biostatisticians retain responsibility for methodological choices, interpretation and regulatory accountability.
+
+::: {.fragment}
+
+Foundational decisions around study design, estimand definition and overall analysis strategy require expert judgment to balance statistical rigor, clinical relevance, ethical considerations and regulatory expectations.
+
+:::
+
+[Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
+
+## AI is a tool
 
 Does it solve problems it can solve, or problems we have?
 
+::: {.fragment}
+
 Statisticians can guide that. And evaluate outcome.
+
+:::
+
+::: {.fragment}
 
 Bottlenecks may simply shift: we were never short of drug candidates. Clinical trials are the bottleneck.
 
+:::
+
+::: {.fragment}
+
 Use AI to raise the bar for productivity, efficiency, problem-solving, reliability.
+
+:::
 
 [Frank Harrell](https://hbiostat.org/talks/ai.html#13)
 
-## Jevons’ paradox {.smaller}
+## Jevons’ paradox
 
 Technological improvements that increase the efficiency of a resource’s use lead to a rise, rather than a fall, in total consumption of that resource.
 
+::: {.fragment}
+
 ...there will be some occupations for which the three conditions for the paradox will be met, thereby causing increased employment in those fields, such as radiologists, translators, and coders.
+
+:::
+
+::: {.fragment}
 
 Erik Brynjolfsson (Stanford prof)
 
-## What do AI consultancies say about statistics? {.smaller}
+:::
+
+## What do AI consultancies say about statistics?
 
 While AI enables gains in speed and scale, it also risks eroding the statistical judgment that underpins scientific credibility, and regulatory confidence.
 
-...
+[Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
 
-AI does not diminish the need for biostatistical expertise. As routine tasks are automated, the role shifts toward interrogating assumptions, adjudicating ambiguity and translating evidence into clinically meaningful and regulatory-defensible conclusions. These functions cannot be delegated without compromising evidentiary integrity.
+## What do AI consultancies say about statistics? (continued)
 
-...
+AI does not diminish the need for biostatistical expertise.
 
-This requires intentional investment in building statistical judgment, engaging regulators to enable innovation, repositioning methods groups as scientific co-designers, and expanding skill sets to include AI literacy, regulatory science and communication. Organizations that balance digital acceleration with human capability development will define the future standard for rigorous, trustworthy evidence generation.
+::: {.fragment}
+
+As routine tasks are automated, the role shifts toward interrogating assumptions, adjudicating ambiguity and translating evidence into clinically meaningful and regulatory-defensible conclusions.
+
+:::
+
+::: {.fragment}
+
+These functions cannot be delegated without compromising evidentiary integrity.
+
+:::
 
 [Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
 
+## Investing in human capability
 
-## Six tenets {.smaller}
+This requires intentional investment in building statistical judgment, engaging regulators to enable innovation, repositioning methods groups as scientific co-designers, and expanding skill sets to include AI literacy, regulatory science and communication.
+
+::: {.fragment}
+
+Organizations that balance digital acceleration with human capability development will define the future standard for rigorous, trustworthy evidence generation.
+
+:::
+
+[Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
+
+## Six tenets
+
+::: {.incremental}
 
 1. Use AI, automate what can be automated.
 
@@ -371,16 +532,16 @@ This requires intentional investment in building statistical judgment, engaging 
 
 6. Develop future quantitative scientists.
 
+:::
+
+
 [Vandemeulebroecke et al. (2026)](https://doi.org/10.1002/pst.70159).
 
-Thinking has further evolved.
-
-## Lifelong learning {.smaller}
+## Lifelong learning
 
 Analysts not engaged in lifelong learning are already replaceable by AI.
 
 [Frank Harrell](https://hbiostat.org/talks/ai.html?f=5#12)
-
 
 # Conclusion {background-iframe="https://cicdguy.github.io/colored-particles/"}
 
