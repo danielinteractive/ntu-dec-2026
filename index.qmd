@@ -95,10 +95,9 @@ title-slide-attributes:
   
 :::
 
-# 
+# Statistics in the AI Era
 
-Acknowledgements:
-
+The following slides reproduce the content of Kaspar Rufibach’s presentation, including its backup slides.
 These slides are heavily leaning on Kaspar Rufibach's presentation:
 
 https://numbersman77.github.io/kasparrufibach/talks.html
@@ -107,34 +106,15 @@ Merck KGaA / Boehringer / Sanofi / Bayer Biomarker Exchange Days
 Value proposition for statisticians and other quantitative scientists in AI-enhanced drug development
 https://numbersman77.github.io/kasparrufibach/files/talks/20261103_Rufibach_BiomarkerDays_handout.pdf
 
-
-# Material from Kaspar Rufibach’s presentation
-
-The following slides reproduce the content of Kaspar Rufibach’s presentation, including its backup slides.
-
-## Value proposition for statisticians and other quantitative scientists in AI-enhanced drug development {.smaller}
-
-Kaspar Rufibach OneBIOS 11th November 2026 Generated 2026-11-12 at 08:39:36.
-
-## Acknowledgments {.smaller}
-
-Mike Krams (Berry consultants).
-
-Jenny Devenport (Merck KGaA).
-
-[EFSPI statistical methodology leaders](https://efspieurope.github.io/eml/).
-
-Feedback on my [linkedin post](https://www.linkedin.com/posts/kasparrufibach_value-proposition-for-statisticians-in-age-ugcPost-7522337660535754752-UKNo/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAQJ2qsB_r_XsYhAPWyf_WQeC5V6NOcbIXo).
-
 ## Thought experiment #1 {.smaller}
 
-Thought experiment #1: Your company automates entire development, reporting, and decision-making pipeline using AI.
+Thought experiment #1: Organizations automate entire statistician's job using AI.
 
 By doing so, would they miss anything?
 
 If your answer is...
 
-...no: find another job.
+...no: find another subject.
 
 ...yes: That is your future value proposition.
 
@@ -142,7 +122,7 @@ If your answer is...
 
 Thought experiment #2: Lots of talk about AI making statisticians redundant.
 
-Does anyone ever talk about AI making clinicians redundant? Why not? Are they not even at greater risk?
+Does anyone ever talk about AI making medical doctors redundant? Why not? Are they not even at greater risk?
 
 ## The statistician’s value {.smaller}
 
@@ -172,21 +152,21 @@ The frustration of statisticians not always being included in the right discussi
 
 Activities that never were a good value proposition for statisticians:
 
-- Only being able to design a 2-arm RCT with a logrank test.
+- Only being able to perform a t-test.
 
-- Relying on (clinical) trial data alone for drug development.
+- Relying on routine data set analysis without critical thinking.
 
-- Writing lots of ill-documented bandworm code that only runs on your laptop.
+- Writing lots of ill-documented spaghetti code that only runs on your laptop.
 
 - Just executing what the project team demands.
 
-- Playing gate-keeper for analyses.
+- Playing "gate-keeper" for analyses.
 
-- Manual output generation, QC.
+- Manual output generation and quality control.
 
 You may like the process: programming, data analysis, pure execution, etc.
 
-What counts is the outcome: impact drug development, human judgment.
+What counts is the outcome: impact decisions, human judgment.
 
 ## AI and judgment {.smaller}
 
