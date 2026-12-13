@@ -1,2 +1,6 @@
 *_files/
 index.html
+/.quarto/
+/_site/
+
+**/*.quarto_ipynb
