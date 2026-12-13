@@ -1,5 +1,5 @@
 ---
-title: Why Statisticians are Still Essential in the AI Era
+title: Why Statisticians are (Still) Essential in the AI Era
 subtitle: Guest Lecture at National Taiwan University
 author: Daniel Sabanés Bové
 institute: "RCONIS"
@@ -12,7 +12,7 @@ format:
     slide-number: c/t
     toc: true
     toc-depth: 1
-    footer: 'Why Statisticians are Still Essential in the AI Era | [License](http://creativecommons.org/licenses/by-sa/4.0/ "License: CC BY-SA 4.0")'
+    footer: 'Why Statisticians are (Still) Essential in the AI Era | [License](http://creativecommons.org/licenses/by-sa/4.0/ "License: CC BY-SA 4.0")'
 preload-iframes: true
 title-slide-attributes: 
   data-background-image: assets/research-progress.png
@@ -33,6 +33,8 @@ title-slide-attributes:
 :::
 
 # My career path {background-iframe="https://cicdguy.github.io/colored-particles/"}
+
+## How it started
 
 ::: {.incremental}
 
@@ -89,9 +91,10 @@ title-slide-attributes:
 - But I missed the scientific aspects from Pharma ...   
   ... where we deal not just with numbers, but also biology, medicine, patients, medical doctors, etc.
 - And Roche just started venturing more into R territory, so I built up the Statistical Engineering team there
-- And then last year I co-founded [RCONIS](https://rconis.com) to  
+- And then in 2024 I co-founded [RCONIS](https://rconis.com) to  
   1. help Pharma companies to use (new) statistical methodology in R reliably
   2. be able to work remotely from Taiwan
+- Partner at [RPACT](https://rpact.com) since October 2025
   
 :::
 
@@ -176,25 +179,33 @@ Does it answer the question that was posed?
 
 Judgment determines whether it is an answer we should act upon.
 
-## The value shift {.source-slide}
+## The value shift
 
-![Source slide 9](assets/rufibach-slides/slide-09.png){height="80%"}
+<style>
+.value-shift { display: flex; align-items: center; justify-content: center; gap: 0.35em; margin: 1.5em 0; }
+.value-shift .stage { flex: 1; padding: 1.1em 0.25em; border: 2px solid; border-radius: 0.5em; font-size: 0.72em; font-weight: 600; text-align: center; }
+.value-shift .execution { color: #426b98; background: #edf3f8; }
+.value-shift .interpretation { color: #3186a3; background: #eef7f9; }
+.value-shift .judgment { color: #6456a2; background: #f1eff9; }
+.value-shift .leadership { color: #c21d70; background: #fbecf3; }
+.value-shift .arrow { color: #728397; font-size: 1em; }
+</style>
 
-## The value shift {.source-slide}
+<div class="value-shift">
+  <div class="stage execution fragment">Execution</div>
+  <span class="arrow fragment">→</span>
+  <div class="stage interpretation fragment">Interpretation</div>
+  <span class="arrow fragment">→</span>
+  <div class="stage judgment fragment">Judgment</div>
+  <span class="arrow fragment">→</span>
+  <div class="stage leadership fragment">Decision leadership</div>
+</div>
 
-![Source slide 10](assets/rufibach-slides/slide-10.png){height="80%"}
+::: {.fragment}
+AI drives cost of execution to zero.
 
-## The value shift {.source-slide}
-
-![Source slide 11](assets/rufibach-slides/slide-11.png){height="80%"}
-
-## The value shift {.source-slide}
-
-![Source slide 12](assets/rufibach-slides/slide-12.png){height="80%"}
-
-## The value shift {.source-slide}
-
-![Source slide 13](assets/rufibach-slides/slide-13.png){height="80%"}
+Value migrates to the right.
+:::
 
 ## AI and human responsibility {.smaller}
 
@@ -204,9 +215,9 @@ AI increasingly can:
 
 - Run simulations.
 
-- Draft protocols and SAPs.
+- Draft documents and analysis plans.
 
-- Generate TLFs.
+- Generate tables and plots.
 
 - Identify patterns.
 
@@ -292,33 +303,6 @@ To keep their value in the age of AI statisticians have to move from the backyar
 
 Freely adapted from Tukey and [Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
 
-## References {.smaller}
-
-Bhattacharya, S., Polansky, M., and Rieske, J. (2026). [Biostatistics in the age of AI: Judgment, innovation and the human imperative.](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5) Medium.com.
-
-Bühlmann, P. (2026). [Statistics in the next quarter-century: Playing also in the frontyard?](https://doi.org/10.1016/j.slads.2026.100006)
-
-Statistical Learning and Data Science, 1, 100006.
-
-Donoho, D. L., Kang, J., Lin, X., Mukherjee, B., Nettleton, D., Nugent, R., Rodriguez, A., Xing, E. P., Zheng, T., and Zhu, H. (2026). [”Rebuilding” Statistics in the Age of AI: A Town Hall Discussion on Culture, Infrastructure, and Training.](https://arxiv.org/abs/2601.17510)
-
-Gorst-Rasmussen, A. (2026). [Statistical Leadership of What? Statistics After AI.](https://arxiv.org/abs/2608.29629)
-
-Harbron, C. (2026). [Will the Pharmaceutical Industry Need Statisticians in an AI World?](https://doi.org/10.1002/pst.70100)
-
-Pharmaceutical Statistics, 25(4), e70100.
-
-Hoerl, R. W. (2026). [The future of statistics in an AI era.](https://doi.org/10.1080/08982112.2025.2556222) Quality Engineering, 38(3), 333–345.
-
-Sosa, J. and Betancourt, B. (2026). [Statistics in the Age of AI.](https://arxiv.org/abs/2608.20541)
-
-Vandemeulebroecke, M., Akacha, M., Kähler Holst, K., Krams, M., Magnusson, B., Perperoglou, A., Rufibach, K., and Wright, D. (2026). [Towards a value proposition for statisticians and other quantitative scientists in AI-enhanced drug development.](https://doi.org/10.1002/pst.70159) On behalf of the EFSPI Statistical Methodology Leaders.
-
-## Thank you for your attention {.smaller}
-
-[kaspar.rufibach@merckgroup.com](mailto:kaspar.rufibach@merckgroup.com)  
-[bit.ly/bios abs](http://bit.ly/bios_abs)  
-[www.kasparrufibach.ch](http://www.kasparrufibach.ch)
 
 ## What do statisticians bring to the table? {.smaller}
 
@@ -394,3 +378,47 @@ Thinking has further evolved.
 Analysts not engaged in lifelong learning are already replaceable by AI.
 
 [Frank Harrell](https://hbiostat.org/talks/ai.html?f=5#12)
+
+
+# Conclusion {background-iframe="https://cicdguy.github.io/colored-particles/"}
+
+## Conclusion
+
+::: {.incremental}
+
+- Lifelong learning is essential to stay relevant in the age of AI
+- Your human judgment, creativity, empathy and ethical reasoning remain irreplaceable in the age of AI
+- Embrace AI as a tool to augment your capabilities, not as a replacement for them
+
+:::
+
+## Thank you!
+
+These slides are at  
+[danielinteractive.github.io/ntu-dec-2026](https://danielinteractive.github.io/ntu-dec-2026/)
+
+Welcome to connect at  
+[linkedin.com/in/danielsabanesbove](https://www.linkedin.com/in/danielsabanesbove/)
+
+
+## References {.smaller}
+
+Bhattacharya, S., Polansky, M., and Rieske, J. (2026). [Biostatistics in the age of AI: Judgment, innovation and the human imperative.](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5) Medium.com.
+
+Bühlmann, P. (2026). [Statistics in the next quarter-century: Playing also in the frontyard?](https://doi.org/10.1016/j.slads.2026.100006)
+
+Statistical Learning and Data Science, 1, 100006.
+
+Donoho, D. L., Kang, J., Lin, X., Mukherjee, B., Nettleton, D., Nugent, R., Rodriguez, A., Xing, E. P., Zheng, T., and Zhu, H. (2026). [”Rebuilding” Statistics in the Age of AI: A Town Hall Discussion on Culture, Infrastructure, and Training.](https://arxiv.org/abs/2601.17510)
+
+Gorst-Rasmussen, A. (2026). [Statistical Leadership of What? Statistics After AI.](https://arxiv.org/abs/2608.29629)
+
+Harbron, C. (2026). [Will the Pharmaceutical Industry Need Statisticians in an AI World?](https://doi.org/10.1002/pst.70100)
+
+Pharmaceutical Statistics, 25(4), e70100.
+
+Hoerl, R. W. (2026). [The future of statistics in an AI era.](https://doi.org/10.1080/08982112.2025.2556222) Quality Engineering, 38(3), 333–345.
+
+Sosa, J. and Betancourt, B. (2026). [Statistics in the Age of AI.](https://arxiv.org/abs/2608.20541)
+
+Vandemeulebroecke, M., Akacha, M., Kähler Holst, K., Krams, M., Magnusson, B., Perperoglou, A., Rufibach, K., and Wright, D. (2026). [Towards a value proposition for statisticians and other quantitative scientists in AI-enhanced drug development.](https://doi.org/10.1002/pst.70159) On behalf of the EFSPI Statistical Methodology Leaders.
