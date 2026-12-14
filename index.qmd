@@ -2,8 +2,8 @@
 title: Why Statisticians are (Still) Essential in the AI Era
 subtitle: Guest Lecture at National Taiwan University
 author: Daniel Sabanés Bové
-institute: "RCONIS"
-date: "2024-11-11"
+institute: "RPACT"
+date: "2026-12-14"
 date-format: long
 license: 'CC BY-SA'
 format: 
