@@ -322,17 +322,11 @@ Humans (statisticians) must still own:
 
 We also need to address the paradox:
 
-::: {.fragment}
+::: {.incremental}
 
-AI may destroy the mechanism by which we acquire judgment.
-
-:::
-
-::: {.fragment}
-
-AI makes experts more productive while potentially making it harder to create next generation of experts.
-
-The only source of knowledge is experience. (Attributed to Albert Einstein.)
+- AI may destroy the mechanism by which we acquire judgment.
+- AI makes experts more productive while potentially making it harder to create next generation of experts.
+- "The only source of knowledge is experience." (Attributed to Albert Einstein.)
 
 :::
 
@@ -382,6 +376,39 @@ The only source of knowledge is experience. (Attributed to Albert Einstein.)
 
 :::
 
+
+## From the backyard to the frontyard (Bühlmann, 2026)
+
+
+::: {.fragment}
+
+John Tukey famously remarked that "The best thing about being a statistician is that you get to play in everyone’s backyard."
+
+:::
+
+::: {.incremental}
+
+To keep their value in the age of AI, statisticians have to move from the backyard to the frontyard.
+
+- A strong, visible, and forward-looking education in Statistics is of central importance
+- While AI technologies permeate many sectors of the economy and society, they do not replace statistical thinking nor the process of (mathematical) modeling
+:::
+
+[Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
+
+
+##  From the backyard to the frontyard (cont'd)
+
+Statistical education should therefore rest on three interdependent pillars:
+
+::: {.incremental}
+
+1. A solid grounding in mathematics and principled model formulation, enabling abstraction, rigor and transfer of methods across domains
+2. The ability to use modern computational tools, including Machine Learning and AI techniques, and to apply them responsibly to complex problems arising in science, industry, and society.
+3. Competence in drawing valid conclusions under uncertainty, assessing limitations, ensuring reproducibility, and communicating results clearly and transparently to interdisciplinary collaborators, decision-makers, and the broader public.
+
+:::
+
 ## Where does that leave us?
 
 ::: {.incremental}
@@ -397,38 +424,6 @@ The only source of knowledge is experience. (Attributed to Albert Einstein.)
 - **Commit to training the next generation of judges**: Do not allow automation to eliminate the experiences from which expertise develops.
 
 :::
-
-
-
-## From the backyard to the frontyard (Bühlmann, 2026)
-
-::: {.incremental}
-
-To keep their value in the age of AI, statisticians have to move from the backyard to the frontyard.
-
-- A strong, visible, and forward-looking education in Statistics is of central importance
-- While AI technologies permeate many sectors of the economy and society, they do not replace statistical thinking nor the process of (mathematical) modeling
-:::
-
-::: {.fragment}
-
-John Tukey famously remarked that "The best thing about being a statistician is that you get to play in everyone’s backyard."
-Freely adapted from [Bühlmann (2026)](https://doi.org/10.1016/j.slads.2026.100006).
-
-:::
-
-##  From the backyard to the frontyard (cont'd)
-
-Statistical education should therefore rest on three interdependent pillars:
-
-::: {.incremental}
-
-1. A solid grounding in mathematics and principled model formulation, enabling abstraction, rigor and transfer of methods across domains
-2. The ability to use modern computational tools, including Machine Learning and AI techniques, and to apply them responsibly to complex problems arising in science, industry, and society.
-3. Competence in drawing valid conclusions under uncertainty, assessing limitations, ensuring reproducibility, and communicating results clearly and transparently to interdisciplinary collaborators, decision-makers, and the broader public.
-
-:::
-
 
 ## Programming: Keep the engineering workflow
 
@@ -556,7 +551,7 @@ Organizations that balance digital acceleration with human capability developmen
 
 [Bhattacharya et al. (2026)](https://medium.com/zs-associates/biostatistics-in-the-age-of-ai-judgment-innovation-and-the-human-imperative-430b1e5dc6c5).
 
-## Six tenets
+## Six principles
 
 ::: {.incremental}
 
@@ -615,6 +610,8 @@ Donoho, D. L., Kang, J., Lin, X., Mukherjee, B., Nettleton, D., Nugent, R., Rodr
 Gorst-Rasmussen, A. (2026). [Statistical Leadership of What? Statistics After AI.](https://arxiv.org/abs/2608.29629)
 
 Harbron, C. (2026). [Will the Pharmaceutical Industry Need Statisticians in an AI World?](https://doi.org/10.1002/pst.70100) Pharmaceutical Statistics, 25(4), e70100.
+
+Harrell, F. (2026?) [Thoughts About the Roles of AI for Statistics](https://hbiostat.org/talks/ai.html). Talk.
 
 Hoerl, R. W. (2026). [The future of statistics in an AI era.](https://doi.org/10.1080/08982112.2025.2556222) Quality Engineering, 38(3), 333–345.
 
