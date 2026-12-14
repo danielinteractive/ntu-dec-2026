@@ -379,6 +379,7 @@ We also need to address the paradox:
 
 ## From the backyard to the frontyard (Bühlmann, 2026)
 
+To keep their value in the age of AI, statisticians have to move from the backyard to the frontyard.
 
 ::: {.fragment}
 
@@ -388,7 +389,6 @@ John Tukey famously remarked that "The best thing about being a statistician is 
 
 ::: {.incremental}
 
-To keep their value in the age of AI, statisticians have to move from the backyard to the frontyard.
 
 - A strong, visible, and forward-looking education in Statistics is of central importance
 - While AI technologies permeate many sectors of the economy and society, they do not replace statistical thinking nor the process of (mathematical) modeling
